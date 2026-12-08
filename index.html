@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка профиля</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="icon" href="avatar2.png" type="image/png">
+    <script type="module" src="/script.js"></script>
+</head>
+<body>
+    <div class="profile-card">
+        <img id="profilePhoto" src="avatar2.png" alt="Фото профиля">
+        <button id="changePhotoBtn" data-hint="Показать другое фото профиля">Изменить фото</button>
+        <h1 id="username">Алексей</h1>
+        <label for="nameInput">Новое имя:</label>
+        <input id="nameInput" type="text" value="Алексей">
+        <p id="nameError" class="hidden">Имя не может быть пустым.</p>
+        <button id="changeNameBtn" data-hint="Изменить имя на Мария">Изменить имя</button>
+        <button id="resetNameBtn" data-hint="Вернуть имя Алексей">Сбросить имя</button>
+        <p id="bio">Я учусь на фронтенд-разработчика.</p>
+        <button id="toggleBioBtn" data-hint="Скрыть или показать биографию">Биография</button>
+        <button id="toggleHobbiesBtn" data-hint="Скрыть или показать любимые хобби">Хобби</button>
+        <div id="hobbies" class="hidden">
+            <p>Любимые хобби: программирование, чтение, спорт.</p>
+        </div>
+        <p>Лайки: <span id="likes">0</span></p>
+        <button id="likeBtn" data-hint="Увеличить количество лайков на один">Поставить лайк</button>
+        <button id="ClearLike" data-hint="Обнулить количество лайков">Сбросить лайки</button>
+        <button id="themeBtn" data-hint="Переключить светлую и тёмную тему">Сменить тему</button>
+        <p id="hint" class="hidden"></p>
+    </div>
+</body>
+</html>
